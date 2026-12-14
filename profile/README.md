@@ -8,7 +8,7 @@
 
 ### 📖 在线阅读
 
-**[solerefit.suqishuo.cn](https://solerefit.suqishuo.cn)**
+**[solerefit.com](https://solerefit.com/)**
 
 ### 📦 项目仓库
 
